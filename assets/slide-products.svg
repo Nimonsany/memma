@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 500">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1240"/><stop offset="1" stop-color="#050a2a"/></linearGradient>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#22d3ee"/><stop offset="0.55" stop-color="#1e6bff"/><stop offset="1" stop-color="#7c3aed"/></linearGradient>
+  </defs>
+  <rect width="1200" height="500" fill="url(#bg)"/>
+  <circle cx="980" cy="120" r="220" fill="#22d3ee" opacity="0.18"/>
+  <circle cx="1100" cy="430" r="160" fill="#1e6bff" opacity="0.15"/>
+  <circle cx="980" cy="250" r="150" fill="none" stroke="url(#g)" stroke-width="2" opacity="0.5"/>
+  <circle cx="980" cy="250" r="105" fill="none" stroke="url(#g)" stroke-width="2" opacity="0.35"/>
+  <rect x="912" y="182" width="136" height="136" rx="30" fill="url(#g)" opacity="0.85" transform="rotate(12 980 250)"/>
+  <text x="90" y="120" font-family="Arial, sans-serif" font-size="22" font-weight="700" letter-spacing="4" fill="#22d3ee">DIGITAL PRODUCTS</text>
+  <text x="90" y="200" font-family="Arial, sans-serif" font-size="60" font-weight="800" fill="#ffffff">Digital Products</text>
+  <text x="90" y="258" font-family="Arial, sans-serif" font-size="27" fill="#a7b0d6">Templates, e-books, courses and tools</text>
+  <text x="90" y="294" font-family="Arial, sans-serif" font-size="27" fill="#a7b0d6">ready to download and use</text>
+  <rect x="90" y="340" width="260" height="62" rx="31" fill="url(#g)"/>
+  <text x="220" y="379" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#ffffff">View Products</text>
+</svg>
